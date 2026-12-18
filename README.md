@@ -6,7 +6,7 @@ This repository serves as a central collection of my personal projects, develope
 
 ## Project Template
 
-The [Project Template](https://github.com/oskardeclerck/project-template) serves as a reusable foundation for my projects, providing a consistent structure for frontend, backend, infrastructure, CI/CD workflows and documentation.
+The [Project Template](https://github.com/oskardeclerck/project-template) is a reusable starting point for full-stack software projects. It includes a Vue frontend, an ASP.NET Core API, a PostgreSQL database, Terraform infrastructure, GitHub Actions workflows, and project documentation.
 
 ## Projects
 
